@@ -3,6 +3,8 @@
 - base your branches from develop
 - create your branch
 - push to develop
+- create a PR
+- currently there are no rules for approvals, however Tom and I are the only collaborators on this project so we are the only ones who can merge code
 - once code looks good merge to master
 - github will then deploy automatically to heroku
 
